@@ -1,3 +1,5 @@
+/* enquiry tracking */
+(function(){var s=document.createElement('script');s.src='/assets/js/track.js';document.head.appendChild(s);})();
 /**
  * PTC Shared Components — injected into all pages
  * Handles: Nav, Footer, WhatsApp Floater, Geo-IP Floating Bubble, Breadcrumbs, Search logic
@@ -328,23 +330,7 @@ window.getProductPageLink = function (result) {
     const floatEl = document.getElementById('ptc-wa-float');
     if (floatEl) {
       floatEl.href = waUrl;
-      floatEl.addEventListener('click', function () {
-        if (typeof gtag === 'function') {
-          gtag('event', 'whatsapp_click', { event_category: 'lead', event_label: 'float_button', page_path: path });
-        }
-      });
     }
-
-    // ── GA4 EVENT DELEGATION ─────────────────────────────────────────────────
-    document.addEventListener('click', function (e) {
-      if (typeof gtag !== 'function') return;
-      var wa  = e.target.closest('a[href*="wa.me"]');
-      var tel = e.target.closest('a[href^="tel:"]');
-      var ml  = e.target.closest('a[href^="mailto:"]');
-      if (wa)  gtag('event', 'whatsapp_click', { event_category: 'lead', event_label: wa.textContent.trim().substring(0, 40) || 'link', page_path: path });
-      if (tel) gtag('event', 'phone_click',    { event_category: 'lead', page_path: path });
-      if (ml)  gtag('event', 'email_click',    { event_category: 'lead', event_label: ml.href, page_path: path });
-    }, true);
 
     // ── EXIT INTENT ON PRODUCT PAGES ────────────────────────────────────────
     if (path.indexOf('/pages/aftermarket-') >= 0) {

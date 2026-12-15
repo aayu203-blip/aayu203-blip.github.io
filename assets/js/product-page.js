@@ -1,3 +1,5 @@
+/* enquiry tracking */
+(function(){var s=document.createElement('script');s.src='/assets/js/track.js';document.head.appendChild(s);})();
 (function(){
 'use strict';
 // Constants
