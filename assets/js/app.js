@@ -4594,7 +4594,10 @@ const FOOTER_COLS = [{
   links: [['Engine Parts', '/volvo/engine-parts/'], ['Hydraulic Parts', '/volvo/hydraulic-parts/'], ['Filters', '/volvo/filters/'], ['Undercarriage', '/komatsu/undercarriage/'], ['Transmission', '/volvo/transmission-parts/'], ['All Categories', '/volvo/']]
 }, {
   h: 'Company',
-  links: [['About PTC', '/about.html'], ['Blog & Guides', '/blog/'], ['Parts Interchange Lookup', '/parts-interchange-lookup.html'], ['Contact Us', '/contact.html'], ['Int\'l Shipping', '/deliveries.html'], ['Get a Quote', '/get-a-quote.html']]
+  links: [['About PTC', '/about.html'], ['Blog & Guides', '/blog/'], ['Parts by Machine Model', '/equipment-models/'], ['Parts Interchange Lookup', '/parts-interchange-lookup.html'], ['Contact Us', '/contact.html'], ['Int\'l Shipping', '/deliveries.html'], ['Get a Quote', '/get-a-quote.html']]
+}, {
+  h: 'Industries',
+  links: [['Construction Equipment', '/construction-equipment-parts.html'], ['Commercial Fleet', '/commercial-fleet-parts.html'], ['Marine Engines', '/marine-engine-parts.html'], ['Oil & Gas Equipment', '/oil-gas-equipment-parts.html']]
 }];
 function Footer() {
   const {
@@ -4617,7 +4620,7 @@ function Footer() {
   }, /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'grid',
-      gridTemplateColumns: isMobile ? 'repeat(2,1fr)' : '2fr 1fr 1fr 1fr',
+      gridTemplateColumns: isMobile ? 'repeat(2,1fr)' : '2fr 1fr 1fr 1fr 1fr',
       gap: isMobile ? 28 : 48,
       marginBottom: isMobile ? 32 : 48
     }
