@@ -3594,8 +3594,9 @@ function App() {
 ReactDOM.createRoot(document.getElementById('root')).render(/*#__PURE__*/React.createElement(App, null));
 </script>
 
+<style>.ptc-browse{max-width:1200px;margin:0 auto;padding:20px 20px 8px;font-family:'Barlow',Arial,sans-serif;color:#cfc9bf}.ptc-browse h2{font-size:15px;font-weight:700;color:#F0ECE6;margin:0 0 10px;letter-spacing:.02em}.ptc-browse p{margin:0 0 10px;font-size:13px}.ptc-browse ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px}.ptc-browse a{color:#FFB81C;font-size:13px;text-decoration:none}.ptc-browse a:hover{text-decoration:underline}</style>
 <!-- ptc-hub-links -->
-<div style="display:none" aria-hidden="true">
+<div class="ptc-browse">
   <nav aria-label="JCB parts — markets and models">
     <h2>JCB Parts — Global Markets and Models</h2>
     <ul>
@@ -3605,10 +3606,17 @@ ReactDOM.createRoot(document.getElementById('root')).render(/*#__PURE__*/React.c
 </div>
 
 <!-- ptc-orphan-recovery-links -->
-<div style="display:none" aria-hidden="true">
+<div class="ptc-browse">
   <nav aria-label="JCB additional parts">
     <h2>Additional Jcb Parts</h2>
     <ul><li><a href="/jcb/spare-parts/320-04276.html">320-04276 — Spare Parts</a></li><li><a href="/jcb/spare-parts/04-601300.html">04-601300 — Spare Parts</a></li><li><a href="/jcb/spare-parts/123-09418.html">123-09418 — Spare Parts</a></li></ul>
+  </nav>
+</div>
+<!-- parts-listing-extra -->
+<div class="ptc-browse">
+  <nav aria-label="Spare Parts — All parts index">
+    <h2>JCB Spare Parts</h2>
+    <a href="https://partstrading.com/jcb/spare-parts/page-1.html" style="color:rgba(255,184,28,.7);font-size:12px;font-weight:600;padding:4px 10px;border:1px solid rgba(255,184,28,.2);border-radius:4px;text-decoration:none">Page 1</a>
   </nav>
 </div>
 </body>
