@@ -618,7 +618,10 @@ function render(){
     ${buildFooter()}
     ${buildWAFloat()}
   `;
-  document.getElementById('root').innerHTML=html;
+  const _root=document.getElementById('root');
+  if(!_root) return false; // older static pages (Kobelco / John Deere) have no #root: keep their static HTML
+  _root.innerHTML=html;
+  return true;
 }
 
 // ── INIT ──
@@ -734,7 +737,7 @@ function initNav(){
 }
 
 // Run
-render();
+if(render()!==false){
 initProgress();
 initCountdown();
 initCopy();
@@ -743,4 +746,5 @@ initScrollSpy();
 initWAFloat();
 initNav();
 initSearch();
+}
 })();
