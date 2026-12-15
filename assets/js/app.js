@@ -2057,7 +2057,7 @@ function Hero() {
       letterSpacing: '0.2em',
       textTransform: 'uppercase'
     }
-  }, "Est. 1956 \xB7 Mumbai \xB7 Open Now")), /*#__PURE__*/React.createElement("h1", {
+  }, "Spare parts supplier \xB7 Mumbai, India \xB7 Est. 1956")), /*#__PURE__*/React.createElement("h1", {
     className: "fu2",
     style: {
       fontFamily: D,
@@ -2506,6 +2506,85 @@ function StatsBar() {
 }
 
 // ── HOW IT WORKS ──────────────────────────────────────────────────────────────
+// ── SUPPLIER INTRO (keyword-rich, crawlable text + links) ─────────────
+function SupplierIntro() {
+  const {
+    T,
+    AMBER,
+    isMobile
+  } = useTheme();
+  const brands = [['Caterpillar (CAT)', '/cat/'], ['Komatsu', '/komatsu/'], ['Volvo', '/volvo/'], ['Scania', '/scania/'], ['Hitachi', '/hitachi/'], ['Kobelco', '/kobelco/'], ['Sany', '/sany/'], ['JCB', '/jcb/'], ['Liugong', '/liugong/']];
+  const pStyle = {
+    fontFamily: B,
+    fontSize: isMobile ? 15 : 17,
+    color: T.textMuted,
+    lineHeight: 1.75,
+    marginBottom: 20,
+    maxWidth: 820
+  };
+  return /*#__PURE__*/React.createElement("section", {
+    "aria-labelledby": "supplier-intro-heading",
+    style: {
+      background: T.bgAlt,
+      padding: isMobile ? '56px 20px' : '88px 32px',
+      borderTop: `1px solid ${T.border}`
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      maxWidth: 1360,
+      margin: '0 auto'
+    }
+  }, /*#__PURE__*/React.createElement(Label, null, "About Parts Trading Company"), /*#__PURE__*/React.createElement("h2", {
+    id: "supplier-intro-heading",
+    style: {
+      fontFamily: D,
+      fontWeight: 900,
+      fontSize: 'clamp(30px,4.2vw,54px)',
+      color: T.text,
+      lineHeight: 1,
+      letterSpacing: '-0.02em',
+      textTransform: 'uppercase',
+      marginBottom: 28
+    }
+  }, "Heavy equipment spare parts", /*#__PURE__*/React.createElement("br", null), /*#__PURE__*/React.createElement("span", {
+    style: {
+      color: AMBER
+    }
+  }, "supplier in Mumbai, India")), /*#__PURE__*/React.createElement("p", {
+    style: pStyle
+  }, "Parts Trading Company has supplied spare parts for excavators, wheel loaders, dozers, dump trucks, trucks and buses from Vijay Chambers, Grant Road, Mumbai since 1956. We handle OEM and aftermarket parts for Caterpillar, Komatsu, Volvo, Scania, Hitachi, Kobelco, Sany, JCB and Liugong, and ship across India and to buyers in other countries."), /*#__PURE__*/React.createElement("p", {
+    style: pStyle
+  }, "Send us the part number, or your machine model and serial number, on WhatsApp and we will confirm availability and price. You can also ", /*#__PURE__*/React.createElement("a", {
+    href: "/search",
+    style: {
+      color: AMBER
+    }
+  }, "search the catalog by part number"), " or browse by brand below."), /*#__PURE__*/React.createElement("nav", {
+    "aria-label": "Browse spare parts by brand",
+    style: {
+      display: 'flex',
+      flexWrap: 'wrap',
+      gap: 10,
+      marginTop: 8
+    }
+  }, brands.map(([name, href]) => /*#__PURE__*/React.createElement("a", {
+    key: href,
+    href: href,
+    style: {
+      fontFamily: D,
+      fontWeight: 800,
+      fontSize: 15,
+      letterSpacing: '0.04em',
+      textTransform: 'uppercase',
+      color: T.text,
+      textDecoration: 'none',
+      border: `1px solid ${T.border}`,
+      borderRadius: 999,
+      padding: '10px 18px'
+    }
+  }, name, " parts")))));
+}
+
 function HowItWorks() {
   const {
     T,
@@ -3878,7 +3957,7 @@ function Testimonials() {
       fontSize: 13,
       color: T.textMuted
     }
-  }, "4.8 / 5 from 250+ international buyers"))), /*#__PURE__*/React.createElement("div", {
+  }, "Rated 5.0 on Google"))), /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'grid',
       gridTemplateColumns: 'repeat(auto-fill,minmax(340px,1fr))',
@@ -5026,7 +5105,7 @@ function OperationsStrip() {
       style: {
         position: 'absolute',
         inset: 0,
-        backgroundImage: `url(${s.img})`,
+        backgroundImage: inView ? `url(${s.img})` : 'none',
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         transform: hov ? 'scale(1.04)' : 'scale(1)',
@@ -5151,7 +5230,7 @@ function IndustryCard({
       position: 'relative',
       overflow: 'hidden',
       background: ind.gradient,
-      backgroundImage: `url(${ind.img}), ${ind.gradient}`,
+      backgroundImage: inView ? `url(${ind.img}), ${ind.gradient}` : ind.gradient,
       backgroundSize: 'cover',
       backgroundPosition: 'center',
       opacity: inView ? 1 : 0,
@@ -5857,6 +5936,6 @@ function App() {
     onSearchOpen: openSearch
   }), /*#__PURE__*/React.createElement("main", {
     id: "main-content"
-  }, /*#__PURE__*/React.createElement(Hero, null), /*#__PURE__*/React.createElement(StatsBar, null), /*#__PURE__*/React.createElement(TrustStrip, null), /*#__PURE__*/React.createElement(LiveActivity, null), /*#__PURE__*/React.createElement(BrandGrid, null), /*#__PURE__*/React.createElement(HowItWorks, null), /*#__PURE__*/React.createElement(OperationsStrip, null), /*#__PURE__*/React.createElement(Industries, null), /*#__PURE__*/React.createElement(ProductCategories, null), /*#__PURE__*/React.createElement(PopularParts, null), /*#__PURE__*/React.createElement(EquipmentModels, null), /*#__PURE__*/React.createElement(GlobalReach, null), /*#__PURE__*/React.createElement(CaseStudies, null), /*#__PURE__*/React.createElement(Testimonials, null), /*#__PURE__*/React.createElement(BlogPreview, null), /*#__PURE__*/React.createElement(FAQ, null), /*#__PURE__*/React.createElement(WhatsAppCTA, null), /*#__PURE__*/React.createElement(Contact, null)), /*#__PURE__*/React.createElement(Footer, null), /*#__PURE__*/React.createElement(MobileStickyBar, null), /*#__PURE__*/React.createElement(WAFloatPill, null))));
+  }, /*#__PURE__*/React.createElement(Hero, null), /*#__PURE__*/React.createElement(StatsBar, null), /*#__PURE__*/React.createElement(TrustStrip, null), /*#__PURE__*/React.createElement(BrandGrid, null), /*#__PURE__*/React.createElement(SupplierIntro, null), /*#__PURE__*/React.createElement(HowItWorks, null), /*#__PURE__*/React.createElement(OperationsStrip, null), /*#__PURE__*/React.createElement(Industries, null), /*#__PURE__*/React.createElement(ProductCategories, null), /*#__PURE__*/React.createElement(PopularParts, null), /*#__PURE__*/React.createElement(EquipmentModels, null), /*#__PURE__*/React.createElement(GlobalReach, null), /*#__PURE__*/React.createElement(CaseStudies, null), /*#__PURE__*/React.createElement(Testimonials, null), /*#__PURE__*/React.createElement(BlogPreview, null), /*#__PURE__*/React.createElement(FAQ, null), /*#__PURE__*/React.createElement(WhatsAppCTA, null), /*#__PURE__*/React.createElement(Contact, null)), /*#__PURE__*/React.createElement(Footer, null), /*#__PURE__*/React.createElement(MobileStickyBar, null), /*#__PURE__*/React.createElement(WAFloatPill, null))));
 }
 ReactDOM.createRoot(document.getElementById('root')).render(/*#__PURE__*/React.createElement(App, null));
